@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 export default {
+    allowedDevOrigins: ['192.168.56.1'],
     devIndicators: false, // sembunyikan tombol N saat npm run dev; error tetap tampil
     // Folder induk bisa punya lockfile lain, jadi root ditetapkan di sini.
     turbopack: { root: import.meta.dirname },
